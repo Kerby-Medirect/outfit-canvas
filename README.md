@@ -39,7 +39,7 @@ A fully functional interactive web application that allows users to create and p
 
 1. Clone the repository:
 ```bash
-git clone <repository-url>
+git clone https://github.com/Kerby-Medirect/outfit-canvas.git
 cd outfit-canvas
 ```
 

@@ -62,4 +62,4 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ---
 
-*For more details about upcoming features, see our [GitHub Issues](https://github.com/yourusername/outfit-canvas/issues) page.*
+*For more details about upcoming features, see our [GitHub Issues](https://github.com/Kerby-Medirect/outfit-canvas/issues) page.*

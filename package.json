@@ -9,12 +9,12 @@
   "license": "MIT",
   "repository": {
     "type": "git",
-    "url": "https://github.com/yourusername/outfit-canvas.git"
+    "url": "https://github.com/Kerby-Medirect/outfit-canvas.git"
   },
   "bugs": {
-    "url": "https://github.com/yourusername/outfit-canvas/issues"
+    "url": "https://github.com/Kerby-Medirect/outfit-canvas/issues"
   },
-  "homepage": "https://github.com/yourusername/outfit-canvas#readme",
+  "homepage": "https://github.com/Kerby-Medirect/outfit-canvas#readme",
   "scripts": {
     "dev": "vite",
     "build": "tsc -b && vite build",

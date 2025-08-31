@@ -13,7 +13,7 @@ Thank you for your interest in contributing to Outfit Canvas! This document prov
 1. Fork the repository
 2. Clone your fork:
    ```bash
-   git clone https://github.com/yourusername/outfit-canvas.git
+   git clone https://github.com/Kerby-Medirect/outfit-canvas.git
    cd outfit-canvas
    ```
 3. Install dependencies:
